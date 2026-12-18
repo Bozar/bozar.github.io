@@ -1,0 +1,49 @@
+---
+# Only the main Sass file needs front matter
+---
+
+@charset "utf-8";
+
+/* Light syntax highlighting (Solarized Light Base16) */
+$base00: #fafafa; // Code block background
+$base01: #073642;
+$base02: #586e75;
+$base03: #657b83; // Comments
+$base04: #839496;
+$base05: #586e75; // Default code text
+$base06: #eee8d5;
+$base07: #fdf6e3;
+$base08: #dc322f; // Variables, tags
+$base09: #cb4b16; // Integers, constants
+$base0a: #b58900; // Classes, types
+$base0b: #859900; // Strings
+$base0c: #2aa198; // Support, regex
+$base0d: #268bd2; // Functions, methods
+$base0e: #6c71c4; // Keywords
+$base0f: #d33682;
+
+div.highlighter-rouge,
+figure.highlight {
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+}
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials
+
+/* Shrink Previous / Next post pagination buttons */
+.pagination--pager {
+  width: auto;             /* Stops buttons from stretching to 50% width each */
+  padding: 0.5em 1em;      /* Reduces internal button height and width (default is 1em 2em) */
+  font-size: 0.75em;       /* Shrinks the button text (default is $type-size-5 / 1em) */
+}
+
+/* Hide all Font Awesome icons */
+i[class^="fa-"],
+i[class*=" fa-"],
+.fas,
+.far,
+.fab,
+.fa {
+  display: none !important;
+}

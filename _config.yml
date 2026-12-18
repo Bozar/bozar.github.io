@@ -1,0 +1,48 @@
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "dirt"
+
+plugins:
+  - jekyll-include-cache
+  - jekyll-feed
+  - jekyll-sitemap
+
+title: "Sirius to Dust"
+masthead_title: "Sirius to Dust"
+subtitle: "... and shining Sirius himself shall fall to dust"
+title_separator: "—"
+
+author:
+  name: "Bozar"
+  bio: "Geeks'll Eventually Evolve into Kryptonians."
+  links:
+    - label: "GitHub"
+      url: "https://github.com/Bozar"
+    - label: "itch.io"
+      url: "https://bozar.itch.io/"
+    - label: "Youtube"
+      url: "https://www.youtube.com/@bozar3948"
+
+tag_archive:
+  type: liquid
+  path: /tags/
+
+include:
+  - _pages
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      show_date: true
+      author_profile: false
+      toc: true
+      toc_sticky: true
+      related: true
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
