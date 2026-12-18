@@ -1,8 +1,7 @@
 ---
 title: "DeepSeek Harness：我的技能训练指导"
 date: 2026-12-17
-tags:
-  - 教程
+tags: [教程]
 ---
 
 ## AI Agent 对我来说有什么用处

@@ -1,8 +1,7 @@
 ---
 title: "Skill Drilling with DeepSeek Harness"
 date: 2026-12-18
-tags:
-  - tutorial
+tags: [tutorial]
 ---
 
 ## What Do I Use an AI Agent for
