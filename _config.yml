@@ -21,6 +21,8 @@ author:
       url: "https://bozar.itch.io/"
     - label: "Youtube"
       url: "https://www.youtube.com/@bozar3948"
+    - label: "Twitter"
+      url: "https://x.com/Bozar042"
 
 tag_archive:
   type: liquid

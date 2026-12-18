@@ -3,4 +3,55 @@ title: "About Me"
 permalink: /about/
 ---
 
-Work in progress
+## Background
+
+[BGM: 123 123-42 123-16]
+
+Hi, I'm Bozar. [Sirius to Dust](https://bozar.github.io/) is my personal blog where I share the things I learn and make. I'm interested in playing the chromatic harmonica, developing traditional Roguelike games, and reading and writing. You can also find me on:
+
+- [GitHub](https://github.com/Bozar)
+- [itch.io](https://bozar.itch.io/)
+- [YouTube](https://www.youtube.com/@bozar3948)
+- [Twitter](https://x.com/Bozar042)
+
+## Toolkit
+
+- Harmonica: Seydel NONSLIDER Chromatic
+	- My previous harmonicas, in the order I played them: Suzuki Sirius S-48S, Seydel Saxony, Hohner CX12 and Hohner CX12 Jazz.
+- Text editor: Vim 9
+	- The only thing a Vim ninja cannot do is brew a cup of coffee with three modifier keys.
+	- The only thing a Neovim user does well is write Lua scripts.
+- Programming languages: Bash and Go
+	- How to solve it in a not-so-Polya way? Bash it if it works. Otherwise, Go for it.
+- AI agent: DeepSeek Harness
+	- We are too late. [STATIC] has annihilated [STATIC]. Be glad you're not here, [STATIC]. [STATIC] into the unknown. Find Doctor [STATIC], [STATIC] Lord. [STATIC]. [STATIC] counting on you. I AM COUNTING ON YOU.
+
+## Licensing
+
+Unless otherwise noted:
+
+- Original content by Bozar — posts, pages, and original images — is licensed under [CC BY-NC 4.0]({{ '/LICENSE' | relative_url }}). You may share and adapt it for noncommercial purposes with attribution.
+- Original code — site configuration, Liquid, SCSS, and code snippets — is licensed under the [MIT License]({{ '/LICENSE-CODE' | relative_url }}).
+- Third-party material, such as quotations, third-party images, and trademarks, remains under its own terms and is not relicensed here. The site uses the [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) theme, which is also under its own license.
+
+### Reusing original content
+
+When sharing or adapting original content, include attribution in this form:
+
+```text
+"[Title]" by Bozar is licensed under CC BY-NC 4.0.
+Source: [URL]
+Changes: [none / description]
+License: https://creativecommons.org/licenses/by-nc/4.0/
+```
+
+### Notice template for other content
+
+When a post includes material whose rights belong to someone else, add a notice like this to the post and replace the bracketed fields:
+
+```text
+Third-party content: "[Title]" by [rights holder] is used under [license or permission].
+Source: [URL]
+Changes: [none / description]
+This material is not covered by the site's CC BY-NC 4.0 license.
+```
