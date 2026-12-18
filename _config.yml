@@ -6,6 +6,17 @@ plugins:
   - jekyll-feed
   - jekyll-sitemap
 
+markdown: kramdown
+
+kramdown:
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    guess_lang: true
+    block:
+      line_numbers: true
+
+enable_copy_code_button: true
+
 title: "Sirius to Dust"
 masthead_title: "Sirius to Dust"
 subtitle: "... and shining Sirius himself shall fall to dust"

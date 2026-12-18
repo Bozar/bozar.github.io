@@ -31,6 +31,11 @@ figure.highlight {
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
+/* Limit archive title links to the title text */
+.archive__item-title a[rel="permalink"]::before {
+	content: none;
+}
+
 /* Shrink Previous / Next post pagination buttons */
 .pagination--pager {
   width: auto;             /* Stops buttons from stretching to 50% width each */
@@ -46,6 +51,32 @@ i[class*=" fa-"],
 .fab,
 .fa {
   display: none !important;
+}
+
+/* Text-only label for the code copy button */
+.page__content pre.highlight .clipboard-copy-button {
+	top: -0.1em;
+	width: auto;
+	height: auto;
+	color: $base03;
+	opacity: 0.7;
+	font-family: $sans-serif;
+	font-size: 0.75rem;
+	font-weight: 700;
+	line-height: 1.5;
+
+	&:hover {
+		opacity: 1;
+		color: $base01;
+	}
+}
+
+.page__content pre.highlight .clipboard-copy-button::after {
+	content: "COPY";
+}
+
+.page__content pre.highlight .clipboard-copy-button.copied::after {
+	content: "COPIED";
 }
 
 /* Footer license notice */

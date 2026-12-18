@@ -26,6 +26,10 @@ Hi, I'm Bozar. [Sirius to Dust](https://bozar.github.io/) is my personal blog wh
 - AI agent: DeepSeek Harness
 	- We are too late. [STATIC] has annihilated [STATIC]. Be glad you're not here, [STATIC]. [STATIC] into the unknown. Find Doctor [STATIC], [STATIC] Lord. [STATIC]. [STATIC] counting on you. I AM COUNTING ON YOU.
 
+## Migrating old articles
+
+**[2026/12/18]** I launched this blog today, though my earliest posts on the web go back to 2008. Unfortunately I lost half the logs and nearly forgot my towel during a siege in 1453, so migrating and formatting the archive will take a bit. Check back soon as the old essays trickle in.
+
 ## Licensing
 
 Unless otherwise noted:
