@@ -1,5 +1,5 @@
 ---
-title: "[Dev Blog] Make Tweaks to Improve a Finished Product"
+title: "[Clerk] Make Tweaks to Improve a Finished Product"
 date: 2025-11-04
 tags: [game-dev]
 ---

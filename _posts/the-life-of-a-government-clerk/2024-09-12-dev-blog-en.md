@@ -1,5 +1,5 @@
 ---
-title: "[Dev Blog] The Life of a Government Clerk"
+title: "[Clerk] The Life of a Government Clerk"
 date: 2024-09-12
 tags: [game-dev]
 ---

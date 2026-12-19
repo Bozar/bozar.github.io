@@ -1,5 +1,5 @@
 ---
-title: "[Dev Blog] How to Design It in Polya's Way"
+title: "[Clerk] How to Design It in Polya's Way"
 date: 2025-04-18
 tags: [game-dev]
 ---

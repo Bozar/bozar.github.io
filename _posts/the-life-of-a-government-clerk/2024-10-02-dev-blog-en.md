@@ -1,5 +1,5 @@
 ---
-title: "[Dev Blog] Let PC Interact with a Static Dungeon"
+title: "[Clerk] Let PC Interact with a Static Dungeon"
 date: 2024-10-02
 tags: [game-dev]
 ---

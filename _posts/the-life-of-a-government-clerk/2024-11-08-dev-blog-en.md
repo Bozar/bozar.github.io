@@ -1,5 +1,5 @@
 ---
-title: "[Dev Blog] Rethink Game Design"
+title: "[Clerk] Rethink Game Design"
 date: 2024-11-08
 tags: [game-dev]
 ---

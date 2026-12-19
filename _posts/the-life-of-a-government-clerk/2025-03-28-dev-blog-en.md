@@ -1,5 +1,5 @@
 ---
-title: "[Dev Blog] Create a More Detailed Static Testing Dungeon"
+title: "[Clerk] Create a More Detailed Static Testing Dungeon"
 date: 2025-03-28
 tags: [game-dev]
 ---

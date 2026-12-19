@@ -1,5 +1,5 @@
 ---
-title: "[开发日志] 城堡书记员（The Life of a Government Clerk）"
+title: "[书记员] 城堡书记员（The Life of a Government Clerk）"
 date: 2024-09-14
 tags: [游戏开发]
 ---
