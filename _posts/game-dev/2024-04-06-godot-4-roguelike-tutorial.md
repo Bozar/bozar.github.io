@@ -1,7 +1,7 @@
 ---
 title: "Godot 4 Roguelike Tutorial"
 date: 2024-04-06
-tags: [game-dev, tutorial]
+tags: [game-dev]
 ---
 
 This tutorial shows how to build a single player, turn based Roguelike game with Godot 4 engine and GDScript. You can find source code on [GitHub](https://github.com/Bozar/godot-4-roguelike-tutorial). The finished game is available on [GitHub release page](https://github.com/Bozar/godot-4-roguelike-tutorial/releases) or [itch.io page](https://bozar.itch.io/godot-4-roguelike-tutorial). There is also a [demo video](https://youtu.be/kccooZw6gTY) on Youtube. It is a successor to my [Godot 3 tutorial](https://github.com/Bozar/GodotRoguelikeTutorial/wiki) with two differences.

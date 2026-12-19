@@ -1,7 +1,7 @@
 ---
 title: "User Tips for Seydel NONSLIDER Chromatic"
 date: 2026-08-25
-tags: [harmonica, tutorial]
+tags: [harmonica]
 ---
 
 NOTE: This article is also posted on [r/harmonica](https://www.reddit.com/r/harmonica/comments/1vxszek/).
