@@ -36,6 +36,11 @@ figure.highlight {
 	content: none;
 }
 
+/* Hide post excerpts in listings */
+.archive__item-excerpt {
+	display: none;
+}
+
 /* Shrink Previous / Next post pagination buttons */
 .pagination--pager {
   width: auto;             /* Stops buttons from stretching to 50% width each */
