@@ -1,101 +1,101 @@
 ---
-title: "DeepSeek Harness：我的技能训练指导"
-date: 2026-12-17
-tags: [教程]
+title: "Skill Drilling with DeepSeek Harness"
+date: 2026-12-18
+tags: [tutorial]
 ---
 
-## AI Agent 对我来说有什么用处
+## What Do I Use an AI Agent for
 
-> 有需要，就唤醒我。
+> Wake me when you need me.
 >
-> 约翰-117，《光环》
+> John-117, *Halo*
 
-我有几个爱好，每一个都需要不同的技能：吹半音阶口琴，开发游戏（主要是传统 Roguelike 游戏），学英语，阅读和写作。我经常问自己三个问题。
+I have hobbies in various fields, and each of them requires a different skill: playing chromatic harmonica, developing games (mainly traditional Roguelikes), learning English, and reading and writing. I keep asking myself three questions.
 
-- 目前走在正轨上吗？
-	- 为了实现目标甲，学习技能乙是否有用？
-- 怎样有效率地实现目标？
-	- 我打算用三个月、每周三小时实现某个目标，有没有可行方案？
-- 怎样克服障碍？
-	- 我大概知道遇到了什么问题，也设想了几个解决方案。我的猜想对吗？选择哪个方案？
+- Am I on the right track?
+	- To achieve X, does learning Y help?
+- How to do it efficiently?
+	- I want to achieve X in 3 months, with 3 hours per week. Is there a feasible schedule?
+- How to overcome an obstacle?
+	- I have a vague assumption about why I'm stuck. I also have a few possible solutions. Is my assumption correct? Which solution should I choose?
 
-如果花费一点时间，我能够通过试错、搜索互联网、询问别人解决问题。然而这要花费时间。时间就是金钱，我的朋友。因此，我希望有一位跨领域专家，提供私人定制的指导意见。这位专家应当严格、耐心、高效，而且无论什么时候唤醒它，我都不会内疚。AI agent 正是这样一位理想的专家。
+Given time, I can answer these questions by trial and error, searching the web, and consulting a real human. However, it costs precious time. My precious. Therefore, I need a cross-field expert to give me tailored advice. The expert should also be strict, patient, efficient, and I should be able to wake it at any time without feeling guilty. An AI agent is an ideal expert for me.
 
-当我询问如何背乐谱时，这位跨领域专家查看了我写的 [命令行工具代码](https://github.com/Bozar/vocabulary-builder)，指出只要略微修改两份文件，就能消除歧义，更好地显示乐谱。当我反馈说 Skiena 在《算法设计手册（The Algorithm Design Manual）》里写的真实案例（war story）比《追忆似水年华》更加催眠后，专家量身定制了替换方案：“从你自己的游戏开发日志里吸取教训，游戏开发本身蕴含着足够多的案例。”专家和我用了一个星期打磨技能训练指南，没有放过一个逻辑漏洞，始终恪守写在 `AGENTS.md` 里的规则：`Be warm and kind. Say the nice thing when it's true. Say the true thing when it stings. Disagree in one sentence, with your reason. Never flatter.`。
+When I inquired about memorizing sheet music, the cross-field expert suggested patching exactly two files in my [command-line tool](https://github.com/Bozar/vocabulary-builder) to present the sheet in a less ambiguous way. When I reported that Skiena's war stories in *The Algorithm Design Manual* were stronger sleeping pills than *In Search of Lost Time*, the expert provided me with a tailored substitution: "Learn from your own post-mortems because there are enough war stories in game development." The expert spent a week with me to work out a skill drill guide, without letting a single logical loophole slip, and stuck to the rule in `AGENTS.md`: `Be warm and kind. Say the nice thing when it's true. Say the true thing when it stings. Disagree in one sentence, with your reason. Never flatter.`
 
-## 为什么选择 DeepSeek Harness
+## Why Choose DeepSeek Harness
 
-> 探索未至之境。
+> Into the unknown.
 >
 > DeepSeek Harness
 
-因为 DSH 物美价廉（`DeepSeek-V4.1-Flash-1017`，推理等级：高）。
+Because DSH is dead cheap and smart enough to get jobs done (`DeepSeek-V4.1-Flash-1017`, high reasoning effort).
 
-## 如何写出第一轮提示词
+## How to Write the First Prompt
 
-- 我见那壳中幽魂，睿智有如国王。如何恳请他分享智慧？那是个问题。
+- There lives a ghost in the shell, as wise as a king. How to prompt him to share his wisdom? That's the question.
 
-本文所说的“智慧”仅限于此：怎样处理某件事情？这个“某件事情”是我在兴趣爱好领域遇到的问题。问题一旦解决后，我将改变在现实生活中的行为。咨询 agent 之前，先要不断实践，不断思考，尝试自行解决问题。只有在失败三次后，或者要执行长达一周的方案前，停下来起草一份写给 agent 的提示词。这份提示词应当包含以下绝大部分信息，最好全部囊括。详见实际案例：“附录 A：学习数据结构与算法的提示词”。
+I seek a very specific type of wisdom in this article: How to deal with something? This "something" is a problem that emerges from one of my hobbies, and once the problem is solved, it will change my behavior in real life. Before consulting an agent, I keep practicing, keep thinking. Try to solve a problem myself. Only after three failed attempts, or before carrying out a week-long solution, I stop and draft a prompt for an agent. The prompt should contain most (if not all) of the information below. Refer to *Appendix A: A Prompt for Learning Data Structure and Algorithm (DSA)* for a real case.
 
-- 目标：我想做什么事情？
-- 问题：我遇到什么障碍？
-- 资源：我能用哪些东西实现目标？
-- 知识：我知道哪些与目标和问题有关的事情，无论它们能否派上用处？
-- 限制：有哪些事情是我绝对不能做，或者绝对必须做的？
-- 途径：我是否尝试过解决问题，或者有什么方案？
+- Goal: What do I want to achieve?
+- Problem: What's the obstacle before me?
+- Resource: What can I use to achieve the goal?
+- Knowledge: What do I already know that is related to the topic but may or may not be helpful?
+- Restriction: Are there any things that I either cannot do or must do?
+- Approach: Have I tried to solve the problem, or are there any plans?
 
-## 回答读起来感觉不对怎么办
+## What to Do When an Answer Doesn't Click
 
-- 狩猎知识直到将其死死咬住，像 [巴斯克维尔的廷达罗斯猎犬](https://github.com/Bozar/OneMoreLevel/blob/master/user/doc/hound.md) 那样狩猎。
+- Hunt the truth until you can sink your teeth into it. Hunt like [the Tindalos hounds of the Baskervilles](https://github.com/Bozar/OneMoreLevel/blob/master/user/doc/hound.md).
 
-哪怕提出的问题有价值，有价值的答案也不太可能在第一轮对话中浮现。我像华生医生一样困惑到最后一轮，而且我没法事先预测最后一轮何时出现。因此在这个章节，我仅讨论当回答看不懂、感觉不对时要怎么做。别继续敲键盘了。停下来，想一想。不要怀疑 DSH 的推理能力，也不要怀疑自己。DSH 的能力足以胜任技能训练指导，我也知道如何阅读。那么问题出在哪里？
+The answer I need rarely comes in the first turn, even when the question is worth asking. I stay as confused as Dr. Watson until the final turn, and I don't know beforehand when that will come. So in this section, I'll only talk about what to do when the answer doesn't click. Stop pouring text into the input box. Think. Don't doubt DSH's reasoning ability. Nor doubt my own. DSH is overqualified as a skill drill tutor, and I know how to read. So what goes wrong?
 
-- 如果回答过于宽泛，我可能忘了提供“知识”和“限制”，或者我的问题过于笼统了。补充缺失信息，或者询问一个更加明确的问题。
-- 如果回答只是几条规则（苹果有益健康）而不是行动（每天下午六点吃一个苹果），我可能忘了提供“问题”或者“途径”。补充缺失信息。
-- 如果回答确实与行动有关，但是我觉得完全没用，那就不妙了。要么我知识不够，理解不了回答；要么我技能水平有限，做不到回答要求的事情。总而言之，这个回答目前对我没有意义。问一下自己：我真的必须马上解决这个问题吗？如果不需要，忽略它。否则，再问一个问题。怎样把这个障碍分割成若干小块，每一块都是一个能够解决的小障碍？
-- 如果我同意前三分之一的回答内容，不同意中间的三分之一，不理解剩下的三分之一，这表明提问方向是正确的。把回答分成三部分：已知并且同意的，已知并且反对的，未知的。针对后两部分，让 agent 补充更多解释和实例，直到整个回答都变成“已知并且同意”为止。
-- 如果我同意某个回答，可是依旧感觉不对劲，DSH 和我当中有一个可能犯错了。翻阅书籍、咨询另一个 AI agent，交叉对照一下回答。再次确认我是否理解回答中提到的每一个术语。牢记波利亚在《怎样解题》里说过的话：“回到定义（Go back to definitions.）。”
+- If the answer is too general, perhaps I forget to mention my `knowledge` and `restriction`, or my question is too broad. Provide missing information, or ask a more specific question.
+- If the answer is about rules (Apples are good for health.) rather than actions (Eat an apple at 1800 every day.), perhaps I forget to present the `problem` or `approach`. Provide missing information.
+- If the answer IS about actions, but I don't find it useful at all, that's the worst case. It probably means the answer is beyond my field of knowledge or above my skill level. It's meaningless to me for the moment. Ask myself: Do I really need to face this obstacle right now? If not, ignore it. Otherwise, ask another question. How to divide it into chunks, each of which is a solvable sub-obstacle?
+- If I agree with one-third of the answer, disagree with the second third, and have doubts about the last third, that means I'm heading in the right direction. Divide the answer into three parts: known and agreed, known and disagreed, and unknown. Conquer the latter two parts by asking for a source or a worked example until all becomes known and agreed.
+- If I agree with an answer yet it still feels wrong, either DSH or I made a mistake. Read books and consult another AI agent for cross-reference. Double-check whether I understand every term in the answer. Remember what Polya says in *How to Solve It*: "Go back to definitions."
 
-## 怎样后处理聊天记录中的回答
+## What to Do with the Answer in Chat
 
-> 沉浸于思考的人并没有无所事事。劳动既有有形的，也有无形的。
+> A man is not idle because he is absorbed in thought. There is visible labor and there is invisible labor.
 >
-> 雨果，《悲惨世界》
+> Victor Hugo, *Les Misérables*
 
-聊天记录中的回答仅仅是一段蛰伏的数据，等到经过后处理变成技能训练指南，才能派上用处。这份指南包括一份必需的 HTML 聊天记录，以及一份可选的 markdown 文件。如果回答清晰准确，那么我寻找的答案（技能训练指南）就是某一轮回答——比方说，一份耗时 12 周（36 小时）的数据结构与算法学习计划。在我的 DSH 里，生成 HTML 文件用到两个命令：首先用 `/export`（内置命令）导出一份聊天记录的 zip 文件，然后用 `/convert-session-log`（DSH 写的自定义技能）将其转换成 HTML。请读者根据实际情况自行选择转换方式。
+An answer in chat is nothing but a chunk of dormant data. I need to post-process it by turning it into a skill drill guide for me. The guide is composed of an HTML chat log, and an optional markdown file. If the answer is clear and precise, for example, a DSA learning schedule in 12 weeks (or 36 hours), just convert the chat log into a human-friendly HTML file. In my DSH, conversion takes two commands: `/export` (built-in) produces a zip file, and then `/convert-session-log` (a custom skill DSH wrote) turns it into that HTML file. Your mileage may vary.
 
-然而更多时候，答案由分散在许多轮的回答组成。除了生成聊天记录，我还得仔细梳理整份记录，写一份 markdown 格式的 RTTR 文件。RTTR 是指规则（Rule）、工具（Tool）、任务（Task）和理由（Reason）。
+Oftentimes, however, the answer is composed of many parts and scattered across turns. Instead of stopping at the chat log, I go over it and write an RTTR markdown file. RTTR refers to Rule, Tool, Task and Reason.
 
-- 规则：一份列表，写明了实践技能时应该做什么，不应该做什么。
-- 工具：用来完成任务的东西。
-- 任务：一份列表，写明了要做哪些事情。
-- 理由：解释了为什么制定这些规则、安排这些任务。
+- Rule: A bullet list of dos and don'ts when practicing a skill.
+- Tool: Things required to perform my task.
+- Task: A bullet list of things to do.
+- Reason: Explains why rules hold true and why tasks are necessary.
 
-“规则”应当没有歧义、篇幅简短。不要和“工具”与“任务”重叠。将一条长规则拆分为两条短规则。将解释移动到“理由”。理由至少需要一个数据作为支撑，否则它只是一个观点。理由类似代码注释。没必要解释一切，仅解释未来的我认为有争议的内容。如果目前没什么可说的，不要添加理由。
+Rules should be unambiguous and terse. Don't overlap with Tools or Tasks. Break a long rule into two short ones. Move explanations into Reasons. A Reason needs at least one number to support it. Otherwise it's just an opinion. It is similar to a code comment. Don't explain everything. Explain things that I will argue with myself in the future. Don't add a reason if I have nothing to say at the moment.
 
-我先自己写 RTTR 文件，然后让之前回答问题的 agent 检查修改。详见实际案例：“附录 B：适用于小说阅读的 RTTR 文件”。请注意检查修改将比回答问题花费更多时间。举例来说，DSH 用 6 轮（4 小时）回答了我关于背乐谱的所有疑问，随后又耗费 19 轮（7 天）和我一起改进 RTTR 文件。最后总计花费 11.1M 的 token，大约一块钱。我有罪啊，神父，不是因为偷了烛台，而是因为偷了知识。
+I write the file myself, then ask the same agent who answered my question to proofread it. Refer to *Appendix B: An RTTR File for Novel Reading* for a real case. Beware that proofreading takes more time than question and answer. For example, DSH spent 6 turns in 4 hours to answer all my doubts about memorizing sheet music, and another 19 turns in 7 days together with me to improve the RTTR file. It cost 11.1M tokens, which is roughly ¥1.0. O Father, I feel guilty not because of stealing silver candlesticks, but because of shiny knowledge.
 
-## 如何减轻思考和写作的负担
+## How to Ease the Burden of Thinking and Writing
 
-- 阿基里斯（Achilles），已就位。
-- 贝雅特丽齐（Beatrice），已就位。
-- 卡隆（Charon），已就位。
-- 但丁（Dante），已就位。
-- 所有人就位。倒计时 5、4、3、2、1。行动。
+- Achilles, in position.
+- Beatrice, in position.
+- Charon, in position.
+- Dante, in position.
+- All in position. Count down 5, 4, 3, 2, 1. Go.
 
-现在手头有哪些工具？Agent，（HTML 和 markdown 格式的）文本文件，以及我的大脑。不过还缺少最后一件工具。我的大脑上下文窗口十分狭窄，因此要把大脑内存里的数据转储到一个缓冲区，还需要另一个银行储存冷数据。文本文件就是数据银行，那么缓冲区在哪里？
+What do I have now? An agent, (HTML and markdown) text files, and my brain. However, there is one last piece missing. Since my human brain has a narrow context window, I need a buffer to dump data from brain RAM, and a bank for cold storage. Text files are the data bank. But where is my buffer?
 
-准备一摞散装的 A4 纸，用回形针固定。抽出一张纸，沿着长边对折两次后摊开。我既能按顺序写满四栏，把它当作普通的笔记本，也能在第一栏写提纲，将提纲内的每一项内容分别写入后续栏位。我还能同时写两张四栏 A4 纸，将它们对折一次后并排放置，来回参考。详见图 1 实例。最后，废弃购物小票的背面可以拿来写待办事项和摘要，用来快速查阅。四栏 A4 纸和购物小票好比不插电的 tmux。
+Prepare a stack of loose A4 paper, pinned with a clipper. Extract a sheet of paper, fold into quarters along the long side. Write notes either sequentially across the four columns, as in an ordinary notebook, or put a bullet list in column 1 and expand each item in a separate column. I can also fill in two 4-fold sheets at the same time, fold both of them in half, and put them side by side for reference. Figure 1 shows an example. Besides, I also write TODO lists and snippets on the back of outdated receipts as a quick reminder. 4-fold loose sheets and receipts are my unplugged tmux.
 
-![图 1：写在两份四栏 A4 纸上的《美少女战士》乐谱，草稿（左）和编辑稿（右）。](/assets/images/2026-12-17-dsh-skill-drill-cn/01-sailor-moon.png)
+![Figure 1: *Sailor Moon* sheet music on two 4-fold sheets: draft (left), edited version (right).](/assets/images/tutorial/2026-12-17-dsh-skill-drill-cn/01-sailor-moon.png)
 
-图 1：写在两份四栏 A4 纸上的《美少女战士》乐谱，草稿（左）和编辑稿（右）。
+Figure 1: *Sailor Moon* sheet music on two 4-fold sheets: draft (left), edited version (right).
 
-四名小队成员就位后（agent、四栏 A4 纸、文本文件、还有我的大脑），我已经准备好迎接任何挑战。现在是我的（My）回合（GO）！
+With a 4-member team (agent, sheet of paper, text file, and my brain), my body is ready to face any challenge.
 
-## 附录 A：学习数据结构与算法的提示词
+## Appendix A: A Prompt for Learning Data Structure and Algorithm (DSA)
 
-注意：附录是存档文件。可能包含拼写错误、前后不一致和内容错误。
+Note: Appendices are history files. They may contain typos, inconsistencies or errors.
 
 ``````````
 Hi, could you please tell me how to learn data structure and algorithm efficiently? I don't need to find a job or pass an exam. I'm an indie game developer (traditional Roguelike games mainly). I have a vague idea that once I pass a certain DSA threshold, I'll know a poblem could be solved by an algorithm. I think I need training to obtain this hunch, but I don't need to know how to solve a probabliy difficult algorithm problem because books/Google are one key-stroke away.
@@ -116,7 +116,7 @@ I've also browsed [GeeksforGeeks](https://www.geeksforgeeks.org/dsa/dsa-tutorial
 My time budget: 3 hours/week. Ideally, I'd like to finish the course in 3 months, 6 months is acceptable, but no more than a year.
 ``````````
 
-## 附录 B：适用于小说阅读的 RTTR 文件
+## Appendix B: An RTTR File for Novel Reading
 
 ~~~~~~~~~~
 # Read novel
