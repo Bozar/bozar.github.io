@@ -30,6 +30,8 @@ Hi, I'm Bozar. [Sirius to Dust](https://bozar.github.io/) is my personal blog wh
 
 **[2026/12/18]** I launched this blog today, though my earliest posts on the web go back to 2008. Unfortunately I lost half the logs and nearly forgot my towel during a siege in 1453, so migrating and formatting the archive will take a bit. Check back soon as the old essays trickle in.
 
+**[2026/12/19]** Dev blogs moved from [itch.io](https://bozar.itch.io/) to this site. Release notes stayed behind, written by someone and read by no one.
+
 ## Licensing
 
 Unless otherwise noted:
