@@ -60,7 +60,7 @@ tags: [游戏开发]
 
 资源管理是 Roguelike 游戏的关键要素之一，它也是《游戏机制：高级游戏设计技术（Game Mechanics: Advanced Game Design）》的主要话题。本书作者用一种设计语言和一套设计模式（详见附录 B）描述资源流动，给了我极大启发。我先把资源变化写在纸上，然后用 `draw.io` 输入电脑。
 
-![图 1：资源流动图。](/assets/images/the-life-of-a-government-clerk/2024-09-12-dev-blog-en/01-resource-flow.png)
+![图 1：资源流动图。](/assets/images/the-life-of-a-government-clerk/2024-09-12-game-dev-en/01-resource-flow.png)
 
 图 1：资源流动图。
 
@@ -118,7 +118,7 @@ PC 移动时移除“分离”车辆。后续车辆自动填补空缺。
 
 如果 PC 无法移动，游戏结束。
 
-![图 2：倒车。](/assets/images/the-life-of-a-government-clerk/2024-09-12-dev-blog-en/02-go-backward.png)
+![图 2：倒车。](/assets/images/the-life-of-a-government-clerk/2024-09-12-game-dev-en/02-go-backward.png)
 
 图 2：倒车。
 

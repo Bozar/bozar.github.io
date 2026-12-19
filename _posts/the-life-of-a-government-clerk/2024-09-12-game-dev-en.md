@@ -60,7 +60,7 @@ Everything suddenly clicks. A dustman delivers corpses in the smoke-filled Mortu
 
 Resource management is one of the key elements of a Roguelike game. It is also the main topic of *Game Mechanics: Advanced Game Design*. In this book, the author introduced a design language, and a list of design patterns (in Appendix B), to describe resource flow, which I find quite useful. I write down the flow diagram on paper first, then reproduce it in computer with `draw.io`.
 
-![Figure 1: Resource flow diagram.](/assets/images/the-life-of-a-government-clerk/2024-09-12-dev-blog-en/01-resource-flow.png)
+![Figure 1: Resource flow diagram.](/assets/images/the-life-of-a-government-clerk/2024-09-12-game-dev-en/01-resource-flow.png)
 
 Figure 1: Resource flow diagram.
 
@@ -118,7 +118,7 @@ A DETACHED cart will be removed when PC moves. The carts that follows fill in th
 
 The game ends if PC cannot move in any direction.
 
-![Figure 2: Go backward.](/assets/images/the-life-of-a-government-clerk/2024-09-12-dev-blog-en/02-go-backward.png)
+![Figure 2: Go backward.](/assets/images/the-life-of-a-government-clerk/2024-09-12-game-dev-en/02-go-backward.png)
 
 Figure 2: Go backward.
 
