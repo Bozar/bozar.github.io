@@ -55,8 +55,8 @@ tags: [游戏开发]
 每次玩家人物开始行动前，向着四个方向（上下左右）发出射线。检查每一格的地形以及（可能存在的）非玩家人物。一旦射线命中障碍物，返回终点数据。核心函数如下：
 
 ``````````
-	func cast_ray(cast_from_land, cast_from_swamp) -> Dictionary:
-		pass
+func cast_ray(cast_from_land, cast_from_swamp) -> Dictionary:
+	pass
 ``````````
 
 `cast_from_land` 和 `cast_from_swamp` 是两个函数，它们根据玩家人物的当前位置判定射线是否遇到障碍物。字典返回值包括四组数据：

@@ -55,8 +55,8 @@ Whenever player presses Space, the game shows available ablities in four directi
 At the start of PC's turn, cast four rays in four cardinal directions. Check every grid's terrain and NPC (if there is one). Once the ray hits an obstacle, return the end point data. The core function looks like this:
 
 ``````````
-	func cast_ray(cast_from_land, cast_from_swamp) -> Dictionary:
-		pass
+func cast_ray(cast_from_land, cast_from_swamp) -> Dictionary:
+	pass
 ``````````
 
 `cast_from_land` and `cast_from_swamp` are two functions that defines obstacles based on PC's position. The returning Dictionary contains four pairs of data:
