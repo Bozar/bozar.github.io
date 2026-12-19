@@ -36,9 +36,24 @@ figure.highlight {
 	content: none;
 }
 
-/* Hide post excerpts in listings */
-.archive__item-excerpt {
+/* Hide post excerpts in listings, but keep them in search results */
+.initial-content .archive__item-excerpt {
 	display: none;
+}
+
+/* Show a text label for the masthead search toggle */
+.search__toggle {
+	padding-inline: 0.25rem;
+	font-family: $sans-serif;
+	font-size: $type-size-6;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	white-space: nowrap;
+
+	&::after {
+		content: "Search";
+	}
 }
 
 /* Shrink Previous / Next post pagination buttons */
