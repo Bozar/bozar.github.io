@@ -1,7 +1,7 @@
 ---
 title: "《哈姆雷特的生命值（Hamlet's Hit Points）》读书笔记"
 date: 2022-08-31
-tags: [ttrpg-主持人, 阅读, 翻译]
+tags: [ttrpg-主持人, 翻译]
 ---
 
 ## 1

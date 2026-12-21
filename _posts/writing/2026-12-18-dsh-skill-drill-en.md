@@ -1,7 +1,7 @@
 ---
 title: "Skill Drilling with DeepSeek Harness"
 date: 2026-12-18
-tags: [tutorial]
+tags: [writing]
 ---
 
 ## What Do I Use an AI Agent for
@@ -87,7 +87,7 @@ What do I have now? An agent, (HTML and markdown) text files, and my brain. Howe
 
 Prepare a stack of loose A4 paper, pinned with a clipper. Extract a sheet of paper, fold into quarters along the long side. Write notes either sequentially across the four columns, as in an ordinary notebook, or put a bullet list in column 1 and expand each item in a separate column. I can also fill in two 4-fold sheets at the same time, fold both of them in half, and put them side by side for reference. Figure 1 shows an example. Besides, I also write TODO lists and snippets on the back of outdated receipts as a quick reminder. 4-fold loose sheets and receipts are my unplugged tmux.
 
-![Figure 1: *Sailor Moon* sheet music on two 4-fold sheets: draft (left), edited version (right).](/assets/images/tutorial/2026-12-17-dsh-skill-drill-cn/01-sailor-moon.png)
+![Figure 1: *Sailor Moon* sheet music on two 4-fold sheets: draft (left), edited version (right).](/assets/images/writing/2026-12-17-dsh-skill-drill-cn/01-sailor-moon.png)
 
 Figure 1: *Sailor Moon* sheet music on two 4-fold sheets: draft (left), edited version (right).
 
