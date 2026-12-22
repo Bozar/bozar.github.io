@@ -26,7 +26,7 @@ There are only three essential NewGRFs/script: `Improved Town Industries 2`, `IT
 
 In order to make the game world more clearly visible, I use `PURR Universal Rainbow Rails` and `BRIX Realism Is XXXX`. I also turn `BRIX` into a static NewGRF, so that I can open my save file on a new machine for a quick view without having to download `BRIX` (which is huge). If a NewGRF can be turned into static and you want to do so, edit the NewGRF settings normally, then quit the game and open `openttd.cfg`, move the releated line (`BRIX` in this case) below `[newgrf-static]` tag. See Figure 1, below.
 
-![Figure 1: Static NewGRF.](/assets/images/video-game/2023-06-23-openttd-cn/1-static-newgrf.png)
+![Figure 1: Static NewGRF.](/assets/images/video-game/2023-06-23-openttd-cn/1-static-newgrf.webp)
 
 Figure 1: Static NewGRF.
 
@@ -53,7 +53,7 @@ You can also set `Fast forward speed limit` to an interger lower than `100%` to 
 
 Curve length affects train speed and is explained in [openttdcoop](https://wiki.openttdcoop.org/Max_Curve_Speed). I'd like to add a few more notes for clarification. Firstly, a curve is defined by two consecutive turns, both of which are clock-wise or counter clock-wise. In Figure 2, a curve is composed of three tracks marked by X: HEAD, BODY and TAIL.
 
-![Figure 2: Curve length.](/assets/images/video-game/2023-06-23-openttd-cn/2-curve.png)
+![Figure 2: Curve length.](/assets/images/video-game/2023-06-23-openttd-cn/2-curve.webp){: loading="lazy"}
 
 Figure 2: Curve length.
 
@@ -81,7 +81,7 @@ This chicken-egg (population-product) problem can be solved in three steps.
 
 Rumors say that a Dwarf Fortress player spends days staring at the MIGHTY SEVEN and the INITIAL WAGON before unpausing the game, during which time he has done gigabytes of simulations in the head. There is no need to go to such extremes in OpenTTD, but it never hurts to investigate the map before putting down the first railroad. Since our goal in this guide is to produce food, place a sign near a food processing plant, and mark at least one nearby FARM and RANCH, as shown in Figure 3. Signs are very useful and I recommend to bind it to a shortcut key.
 
-![Figure 3: Place signs on the map.](/assets/images/video-game/2023-06-23-openttd-cn/3-signs.png)
+![Figure 3: Place signs on the map.](/assets/images/video-game/2023-06-23-openttd-cn/3-signs.webp){: loading="lazy"}
 
 Figure 3: Place signs on the map.
 
@@ -96,7 +96,7 @@ Every resource node belongs to a town and every processing factory belongs to a 
 
 Note that at least one of the two towns should be related to a resource node or a processing factory. A moderate distance is between 15 to 30 grids, or roughly speaking, within one screen in 2x zoom. I suggest to build a 3-track station. One track for fully loading PASSENGERS, another for fully loading WASTE (more on this below), the last one for unloading. In the future, you can build stations on all four sides of a town. Figure 4 shows a very basic loop system.
 
-![Figure 4: The first loop.](/assets/images/video-game/2023-06-23-openttd-cn/4-first-loop.png)
+![Figure 4: The first loop.](/assets/images/video-game/2023-06-23-openttd-cn/4-first-loop.webp){: loading="lazy"}
 
 Figure 4: The first loop.
 
@@ -120,7 +120,7 @@ Building a WASTE line is a non-trival task in `ITI 2`. The source and destinatio
 - Leaves feed a `parent`, which might be close to a town or in the middle of nowhere. A parent station should be closer to the chosen incinerator than his children.
 - Parents feed grand-parents, then great-grand-parents, until they finally reach the root station, in which a train waits until full and carries WASTE to the incinerator.
 
-![Figure 5: WASTE lines.](/assets/images/video-game/2023-06-23-openttd-cn/5-waste.png)
+![Figure 5: WASTE lines.](/assets/images/video-game/2023-06-23-openttd-cn/5-waste.webp){: loading="lazy"}
 
 Figure 5: WASTE lines.
 
@@ -134,19 +134,19 @@ You should be able to afford any trains and build tracks of any length by this m
 - Use existing trakcs as much as possible.
 - Deliver FOOD from a factory to a station at the edge of a group of towns. Then use another train or road vehicle to dispense FOOD among towns.
 
-![Figure 6: FOOD processing factory.](/assets/images/video-game/2023-06-23-openttd-cn/6-factory.png)
+![Figure 6: FOOD processing factory.](/assets/images/video-game/2023-06-23-openttd-cn/6-factory.webp){: loading="lazy"}
 
 Figure 6: FOOD processing factory.
 
 Figure 6 shows two stations near a factory. LIVESTOCKS and GRAINS are transported into `Sunhouse Woods` via two separate tracks. A long train carries FOOD from `Sunhouse Woods` to `Sunhouse South`, then more short trains send FOOD out. This design enables you to add more tracks to `Sunhouse South` in the future, and keep `Sunhouse Woods`, the FOOD processing factory, simple and efficient. Lastly, note that the FOOD train in Figure 7 and 8 (below) shares most tracks with GRAIN trains.
 
-![Figure 7: FOOD dispenser #1.](/assets/images/video-game/2023-06-23-openttd-cn/7-dispenser-1.png)
+![Figure 7: FOOD dispenser #1.](/assets/images/video-game/2023-06-23-openttd-cn/7-dispenser-1.webp){: loading="lazy"}
 
 Figure 7: FOOD dispenser #1.
 
 In Figure 7, a FOOD train from `Sunhouse South` enters `Sow's Horn Woods`, transfers FOOD and then leaves empty. Another train in a separted station of `Sow's Horn Woods` full loads FOOD and sends to `Lannisport North` and `Skyreach Woods` in turn. The dispenser train does not run on a new line. It shares the same track with a PASSENGER train.
 
-![Figure 8: FOOD dispenser #2.](/assets/images/video-game/2023-06-23-openttd-cn/8-dispenser-2.png)
+![Figure 8: FOOD dispenser #2.](/assets/images/video-game/2023-06-23-openttd-cn/8-dispenser-2.webp){: loading="lazy"}
 
 Figure 8: FOOD dispenser #2.
 

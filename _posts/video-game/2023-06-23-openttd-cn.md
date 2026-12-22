@@ -26,7 +26,7 @@ tags: [电子游戏]
 
 为了让游戏中的地形、建筑和车辆更容易辨认，我使用了 `PURR Universal Rainbow Rails` 和 `BRIX Realism Is XXXX`。我还把 `BRIX` 改成了静态模组（static NewGRF）。因为该模组下载时间较长，改成静态后，当我在新电脑上打开游戏存档时，不用下载该模组就能直接游戏。修改方法如下。首先在游戏内按常规方式修改模组设置，然后退出游戏，打开 `openttd.cfg`，把与模组相关的设置行移动到 `[newgrf-static]` 下方。详见图 1。
 
-![图 1：静态模组。](/assets/images/video-game/2023-06-23-openttd-cn/1-static-newgrf.png)
+![图 1：静态模组。](/assets/images/video-game/2023-06-23-openttd-cn/1-static-newgrf.webp)
 
 图 1：静态模组。
 
@@ -53,7 +53,7 @@ tags: [电子游戏]
 
 弧线长度影响着火车的过弯速度，详见 [openttdcoop](https://wiki.openttdcoop.org/Max_Curve_Speed)。补充几个当初我没弄明白的细节。首先，两个连续弯道定义了一段弧线，这两个弯道必须都是顺时针或者逆时针的。在图 2 中，这段弧线包含三段轨道：头部（HEAD），中段（BODY）和尾部（TAIL）。
 
-![2：弧线长度。](/assets/images/video-game/2023-06-23-openttd-cn/2-curve.png)
+![2：弧线长度。](/assets/images/video-game/2023-06-23-openttd-cn/2-curve.webp){: loading="lazy"}
 
 图 2：弧线长度。
 
@@ -81,7 +81,7 @@ tags: [电子游戏]
 
 据说《矮人要塞》的玩家每次生成新世界后，都会花费数天时间凝视创世七杰和原初货车，在此期间脑海内完成了兆级数据模拟。模拟运输游戏的玩家不必如此极端，但是铺设第一条铁轨前研究一下地图还是有必要的。既然这份指南的目标是运输食物，那么请标记出至少一个农场（Farm）和牧场（Ranch），如图 3 所示。标记功能（Sign）非常实用，我建议把它绑定到快捷键上。
 
-![图 3：在地图上放置标记。](/assets/images/video-game/2023-06-23-openttd-cn/3-signs.png)
+![图 3：在地图上放置标记。](/assets/images/video-game/2023-06-23-openttd-cn/3-signs.webp){: loading="lazy"}
 
 图 3：在地图上放置标记。
 
@@ -96,7 +96,7 @@ tags: [电子游戏]
 
 请注意，上述两个城镇至少有一个靠近资源节点或加工厂。适中的距离通常在 15 格到 30 格之间。换一种更粗略的估计方式，将画面缩小到 2x 倍，两座城镇最好不超过一块屏幕的距离。我建议建造三轨车站。一条轨道用来满载乘客，另一条满载垃圾（详见下文），最后一条卸货。城镇发展后，四个方向都可以建造火车站。图 4 展示了一个非常初始的货物循环网。
 
-![图 4：第一个循环网。](/assets/images/video-game/2023-06-23-openttd-cn/4-first-loop.png)
+![图 4：第一个循环网。](/assets/images/video-game/2023-06-23-openttd-cn/4-first-loop.webp){: loading="lazy"}
 
 图 4：第一个循环网。
 
@@ -120,7 +120,7 @@ tags: [电子游戏]
 - “叶子节点”给“父节点”运输垃圾，这个“父节点”可能位于城镇边缘，或者位于城镇之间的无人区。每个“父节点”应当比“子节点”更接近焚烧炉。
 - 垃圾沿着树形网络一路往上，最终抵达“根节点”车站。一列火车在这里满载垃圾后，直接前往焚烧炉。
 
-![图 5：垃圾运输线。](/assets/images/video-game/2023-06-23-openttd-cn/5-waste.png)
+![图 5：垃圾运输线。](/assets/images/video-game/2023-06-23-openttd-cn/5-waste.webp){: loading="lazy"}
 
 图 5：垃圾运输线。
 
@@ -134,19 +134,19 @@ tags: [电子游戏]
 - 尽可能使用现有铁轨。
 - 把食物运送到若干城镇群边缘，接着使用另一列火车或者地面载具把食物运抵城镇。
 
-![图 6：食物加工厂。](/assets/images/video-game/2023-06-23-openttd-cn/6-factory.png)
+![图 6：食物加工厂。](/assets/images/video-game/2023-06-23-openttd-cn/6-factory.webp){: loading="lazy"}
 
 图 6：食物加工厂。
 
 图 6 包含两座食物加工厂附近的火车站。谷物和家畜通过两条单独的轨道被运往 `Sunhouse Woods`。一列长火车把食物从 `Sunhouse Woods` 运到 `Sunhouse South`，更多列短火车随后分发食物。这个设计让你能够在将来按需要扩大 `Sunhouse South`，添加更多分发火车，同时确保食物加工厂 `Sunhouse Woods` 只有三条轨道，始终高效运转。最后，请注意在下文的图 7 和图 8 中，食物列车与谷物列车共用了大部分铁轨。
 
-![图 7：1 号食物分发站。](/assets/images/video-game/2023-06-23-openttd-cn/7-dispenser-1.png)
+![图 7：1 号食物分发站。](/assets/images/video-game/2023-06-23-openttd-cn/7-dispenser-1.webp){: loading="lazy"}
 
 图 7：1 号食物分发站。
 
 在图 7 中，一列食物火车从 `Sunhouse South` 抵达 `Sow's Horn Woods`，留下食物后空车返回。停留在 `Sow's Horn Woods` 分离式车站的火车满载食物后，先后前往 `Lannisport North` 和 `Skyreach Woods` 送货。食物分发列车没有使用新轨道，而是和乘客列车共用铁轨。
 
-![图 8：2 号食物分发站。](/assets/images/video-game/2023-06-23-openttd-cn/8-dispenser-2.png)
+![图 8：2 号食物分发站。](/assets/images/video-game/2023-06-23-openttd-cn/8-dispenser-2.webp){: loading="lazy"}
 
 图 8：2 号食物分发站。
 

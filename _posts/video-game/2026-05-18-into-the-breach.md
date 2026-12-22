@@ -9,6 +9,6 @@ tags: [电子游戏]
 3. 普通难度容错率很高。我不止一次想要重启时间线，挪腾辗转一番后也能通关。
 4. 游戏非常尊重玩家的时间。一方面玩家能够自行决定单局游戏的长度。另一方面，游戏中没有垃圾时间，玩家每一分钟都在做出有意义的决策（从选择驾驶员和初始岛屿，到战斗中的每一步行动，再到战斗结束后购买物资与升级等）。我很喜欢这种设计思路。
 
-![1-squad-1.jpg](/assets/images/video-game/2026-05-18-into-the-breach/1-squad-1.jpg)
+![1-squad-1.webp](/assets/images/video-game/2026-05-18-into-the-breach/1-squad-1.webp)
 
-![2-squad-2.jpg](/assets/images/video-game/2026-05-18-into-the-breach/2-squad-2.jpg)
+![2-squad-2.webp](/assets/images/video-game/2026-05-18-into-the-breach/2-squad-2.webp){: loading="lazy"}

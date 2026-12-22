@@ -25,7 +25,7 @@ Four years ago (2022/10), I bought NONSLIDER out of curiosity, which although di
 
 ## Learn to Play Seydel NONSLIDER Step-by-Step
 
-![Figure 1: Embouchure.](/assets/images/harmonica/2026-08-25-self-study-03-en/1-nonslider.png)
+![Figure 1: Embouchure.](/assets/images/harmonica/2026-08-25-self-study-03-en/1-nonslider.webp)
 
 Figure 1: Embouchure.
 

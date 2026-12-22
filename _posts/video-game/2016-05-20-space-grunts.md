@@ -45,7 +45,7 @@ Roguelike 游戏的“等待”命令包含四个功能：
 
 《太空步兵》用声音奖励人物每一次攻击。不仅每种枪械开火声效不同，而且不少怪物叫声独特，玩到后来哪怕还没有在屏幕上见到敌人，光听声音就做好了准备。一屋子异形粘液罐（Alien Goo）被射爆后发出毁天灭地的动静，对了，记得站远点，以免乐极生悲，比方说——梆梆梆，梆梆梆。“哈哈，好菜啊！”梆梆梆，梆梆梆，哐！沉默五秒……“我不服，再来！”
 
-![插图 1：异形粘液罐。](/assets/images/video-game/2016-05-20-space-grunts/1-goo.jpg)
+![插图 1：异形粘液罐。](/assets/images/video-game/2016-05-20-space-grunts/1-goo.webp)
 
 插图 1：异形粘液罐。
 
@@ -53,13 +53,13 @@ Roguelike 游戏的“等待”命令包含四个功能：
 
 与 Roguelike 游戏相比，《太空步兵》虽然简化了系统，但是没有降低难度。人物只能携带数量有限的物品，必须时刻提防来自敌人与环境的伤害，死亡后存档将被删除。我花了四十小时苦练技术，仅用一个存档有七成把握抵达第十层，接下来依靠备份和恢复存档，又花了五小时首次通关。
 
-![插图 2：死因统计。那些坑过我的爹们。](/assets/images/video-game/2016-05-20-space-grunts/2-death.jpg)
+![插图 2：死因统计。那些坑过我的爹们。](/assets/images/video-game/2016-05-20-space-grunts/2-death.webp){: loading="lazy"}
 
 插图 2：死因统计。那些坑过我的爹们。
 
 我很享受前四十五小时的游戏过程——不断思考、反复尝试、逐步解决问题。来看一个实际案例，怎样应对插图 3 的情况？
 
-![插图 3：躲在气密门后的强敌。](/assets/images/video-game/2016-05-20-space-grunts/3-monster.jpg)
+![插图 3：躲在气密门后的强敌。](/assets/images/video-game/2016-05-20-space-grunts/3-monster.webp){: loading="lazy"}
 
 插图 3：躲在气密门后的强敌。
 
@@ -76,13 +76,13 @@ Roguelike 游戏的“等待”命令包含四个功能：
 最后看右上角武器伤害。通过拾取升级部件，霰弹枪和射线枪的伤害都提高了
 。请比较插图 2 和插图 3 右上角的数值，下图是射线枪的升级画面。
 
-![插图 4：武器升级。游戏中通过拾取特殊物品升级武器威力和人物能力。](/assets/images/video-game/2016-05-20-space-grunts/4-upgrade.jpg)
+![插图 4：武器升级。游戏中通过拾取特殊物品升级武器威力和人物能力。](/assets/images/video-game/2016-05-20-space-grunts/4-upgrade.webp){: loading="lazy"}
 
 插图 4：武器升级。游戏中通过拾取特殊物品升级武器威力和人物能力。
 
 第二步：分类随身物品。
 
-![插图 5：物品栏。](/assets/images/video-game/2016-05-20-space-grunts/5-inventory.jpg)
+![插图 5：物品栏。](/assets/images/video-game/2016-05-20-space-grunts/5-inventory.webp){: loading="lazy"}
 
 插图 5：物品栏。
 
@@ -155,7 +155,7 @@ Roguelike 游戏的“等待”命令包含四个功能：
 
 第五，缺少重玩价值。游戏提供了三个可选的人物，我觉得这些人物区别不大。首次通关花了我四十五小时，接着用了三小时遵循同样的策略让剩下两个人物迅速通关。然后呢？单靠日常挑战（Daily Challenge）吸引不了我继续玩下去，哪怕有可能 [解锁 B 型皮肤（B-Skin）](http://steamcommunity.com/app/371430/discussions/0/494632768630617172/) 也没用。
 
-![插图 6：B 型皮肤。完成日常挑战有可能解锁这仨歪瓜裂枣。](/assets/images/video-game/2016-05-20-space-grunts/6-b-skin.jpg)
+![插图 6：B 型皮肤。完成日常挑战有可能解锁这仨歪瓜裂枣。](/assets/images/video-game/2016-05-20-space-grunts/6-b-skin.webp){: loading="lazy"}
 
 插图 6：B 型皮肤。完成日常挑战有可能解锁这仨歪瓜裂枣。
 

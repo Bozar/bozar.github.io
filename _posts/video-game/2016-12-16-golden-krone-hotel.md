@@ -26,7 +26,7 @@ tags: [电子游戏]
 
 形态转变与敌我关系允许玩家自行选择游戏方式。比如我喜欢摸黑干坏事，而有的玩家认为 [不能施法简直没法玩](http://steamcommunity.com/app/497800/discussions/0/305509857559921900/#c305509857563378915)。被几个人类包围时，可以近身缠斗，也可以喝药恢复人形。另外，为了击杀或逃避特定敌人，必须像挑选趁手的武器那样选择合适的形态。
 
-![图 1：红袍法师，吸血鬼杀手。](/assets/images/video-game/2016-12-16-golden-krone-hotel/1-mage.jpg)
+![图 1：红袍法师，吸血鬼杀手。](/assets/images/video-game/2016-12-16-golden-krone-hotel/1-mage.webp)
 
 图 1：红袍法师，吸血鬼杀手。
 
@@ -38,7 +38,7 @@ Roguelike 游戏里的时间，或者说轮数，通常与“饥饿度”挂钩�
 
 地形不仅随时间变化，而且影响着怪物的行为。吸血鬼敌人不会进入水池。母蜘蛛死后孵化出五只小蜘蛛，占据五个空格——能否减少小蜘蛛数量？
 
-![图 2：阳光，水池和血迹。](/assets/images/video-game/2016-12-16-golden-krone-hotel/2-terrian.jpg)
+![图 2：阳光，水池和血迹。](/assets/images/video-game/2016-12-16-golden-krone-hotel/2-terrian.webp){: loading="lazy"}
 
 图 2：阳光，水池和血迹。
 

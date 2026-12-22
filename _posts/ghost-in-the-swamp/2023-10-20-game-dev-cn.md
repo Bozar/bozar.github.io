@@ -18,25 +18,25 @@ tags: [游戏开发]
 
 在《游戏机制——高级游戏设计技术》这本书中，作者指出，为了制作一款涌现型游戏，即使用少量规则产生大量可能选择的游戏，你需要建立多个在不同层级上相互作用的反馈循环。一个反馈循环包括了资源的生成、转化和消耗。从这些思路出发，我先在纸上画了几张机制图，然后用 [draw.io](https://app.diagrams.net/) 输入电脑。
 
-![图 1：游戏机制概览。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/1-mechanics.png)
+![图 1：游戏机制概览。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/1-mechanics.webp)
 
 图 1：游戏机制概览。
 
 以上是《沼泽迷魂》的游戏机制。这些示意图仅用于初期构思，它们展示了不同资源之间非定量的关系。此外，我也没有严格遵循《游戏机制》所使用的标志。在我的示意图中，圆圈代表资源池，方框是来源或消耗器，三角代表转换器，菱形是触发器——你可以把它看做按钮，点击后将产生某些效果。
 
-![图 2：最终目标。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/2-final-goal.png)
+![图 2：最终目标。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/2-final-goal.webp){: loading="lazy"}
 
 图 2：最终目标。
 
 游戏的最终目标是一个“锁-钥匙”系统。为了航行到达最终小岛，你需要三件物品和魔法值。为了获得这些物品，你需要消耗魔法值惊吓非玩家人物。因此，游戏大部分时候都在努力确保魔法值引擎顺利运转。
 
-![图 3：魔法值引擎。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/3-mp-engine.png)
+![图 3：魔法值引擎。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/3-mp-engine.webp){: loading="lazy"}
 
 图 3：魔法值引擎。
 
 魔法源头稳定地生成魔法值，有两个因素影响产量。非玩家人物会减少产量。使用鬼魂点亮码头能够增加产量。点亮过程中可能要消耗额外的魔法值，这取决于玩家技术，因此我使用百分号而不是 `+1`。鬼魂和魔法值在两方面产生交互。第一，魔法值越多，鬼魂产量越少。第二，如果被鬼魂附身，惊吓非玩家人物时需要更多魔法值。
 
-![图 4：三件物品：朗姆酒，鹦鹉和手风琴。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/4-items.png)
+![图 4：三件物品：朗姆酒，鹦鹉和手风琴。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/4-items.webp){: loading="lazy"}
 
 图 4：三件物品：朗姆酒，鹦鹉和手风琴。
 
@@ -94,25 +94,25 @@ c0 c1 c2
 
 接下来以 `c2` 系列地图为例展开说明。
 
-![图 5：`c2_0`。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/5-c2-0.png)
+![图 5：`c2_0`。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/5-c2-0.webp){: loading="lazy"}
 
 图 5：`c2_0`。
 
 地图 `c2_0` 是一个空白模板。它要求该系列必须铺设两条通往邻近区域的道路（`-`）。
 
-![图 6：`c2_1`。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/6-c2-1.png)
+![图 6：`c2_1`。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/6-c2-1.webp){: loading="lazy"}
 
 图 6：`c2_1`。
 
 地图 `c2_1` 的骨架是两条平行的水平道路和装饰路面（`=`），通过一条垂直道路连接。玩家人物可以从 `a2` （使用鹦鹉）传送至码头（`H`）。地图右下角可能有一块无法通过的灌木（`+`）。另外还有两条长度随机的道路：`E` 代表起点，`X` 是道路中段，`Z` 标记出最大长度（3 格）。
 
-![图 7：`c2_2`。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/7-c2-2.png)
+![图 7：`c2_2`。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/7-c2-2.webp){: loading="lazy"}
 
 图 7：`c2_2`。
 
 在 `c2_2` 中，骨架是两条较长的水平道路。可以从 `c1` 而不是 `a2` 抵达码头。地图中可能出现的灌木比 `c2_1` 更多。
 
-![图 8：`c2_3`。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/8-c2-3.png)
+![图 8：`c2_3`。](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/8-c2-3.webp){: loading="lazy"}
 
 图 8：`c2_3`。
 

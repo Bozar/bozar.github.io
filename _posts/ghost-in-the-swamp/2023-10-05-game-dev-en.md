@@ -18,25 +18,25 @@ This post-mortem is composed of three parts: (1) designing game mechanics, (2) c
 
 In `Game Mechanics: Advanced Game Design`, the author points out that in order to create an emergent game, that is, a game with a few rules and many more possibilities, you need to build feedback loops that interactive with each othter on different levels. A feedback loop involves the generation, conversion and consumption of resources. Starting from these ideas, I drew a few mechanics diagrams on paper, and then import them into computer using [draw.io](https://app.diagrams.net/).
 
-![Figure 1: Game mechanics: the whole picture.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/1-mechanics.png)
+![Figure 1: Game mechanics: the whole picture.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/1-mechanics.webp)
 
 Figure 1: Game mechanics: the whole picture.
 
 Above are the game mechanics for Ghost in the Swamp. They are used as early stage inspiration, which show the relationships between resources, but are not quantitive. Besides, I do not strictly follows the signs used in `Game Mechanics`. In my diagram, circles are resource pools, squares are sources or sinks, triangles are converters, and diamonds are triggers, which you can think of as a button, when you click it, something happens.
 
-![Figure 2: Final goal.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/2-final-goal.png)
+![Figure 2: Final goal.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/2-final-goal.webp){: loading="lazy"}
 
 Figure 2: Final goal.
 
 The final goal is a lock-key system. In order to sail to the final island, you need three items and mana points. In order to get these items, you need to spook NPCs with mana points. Therefore, the most part of the game is to keep the MP engine running smoothly.
 
-![Figure 3: Mana point engine.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/3-mp-engine.png)
+![Figure 3: Mana point engine.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/3-mp-engine.webp){: loading="lazy"}
 
 Figure 3: Mana point engine.
 
 Mana point source constanlty generates mana points. There are two factors affect the generation amount. NPCs have a negative impact on generation. Lighting a harbor with a ghost can boost the generation. You may cost extra mana points in the process, which partly depends on player's skills, so I use a percent sign instead of `+1`. Ghost and mana points are intertwined in two more ways. The amount of mana points have a negative impact on ghost generation. If you are possessed by a ghost, you need more mana points to spook an NPC.
 
-![Figure 4: Three items: Rum, Parrot & Accordion.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/4-items.png)
+![Figure 4: Three items: Rum, Parrot & Accordion.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/4-items.webp){: loading="lazy"}
 
 Figure 4: Three items: Rum, Parrot & Accordion.
 
@@ -94,25 +94,25 @@ I use [REXPaint](https://www.gridsagegames.com/rexpaint/) to draw maps. Each map
 
 Let's take `c2` series as an example.
 
-![Figure 5: `c2_0`.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/5-c2-0.png)
+![Figure 5: `c2_0`.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/5-c2-0.webp){: loading="lazy"}
 
 Figure 5: `c2_0`.
 
 Map `c2_0` is a blank template. It defines two grids that must be roads (`-`) leading to its neighboring blocks.
 
-![Figure 6: `c2_1`.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/6-c2-1.png)
+![Figure 6: `c2_1`.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/6-c2-1.webp){: loading="lazy"}
 
 Figure 6: `c2_1`.
 
 The backbone of `c2_1` is two parallel horizontal roads and decorated roads (`=`), connected by a vertical path. PC can teleport to the harbor (`H`) from `a2`. There might be an impassable bush (`+`) in the lower right corner. There are also two roads of random length: `E` is the starting point, `X` is the middle point, and `Z` marks the maximum possible length (3 grids long).
 
-![Figure 7: `c2_2`.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/7-c2-2.png)
+![Figure 7: `c2_2`.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/7-c2-2.webp){: loading="lazy"}
 
 Figure 7: `c2_2`.
 
 In `c2_2`, the backbone is two long horzontal paths. The harbor is reachable from `c1`, rather than `a2`. There are more potential bushes than `c2_1`.
 
-![Figure 8: `c2_3`.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/8-c2-3.png)
+![Figure 8: `c2_3`.](/assets/images/ghost-in-the-swamp/2023-10-05-game-dev-en/8-c2-3.webp){: loading="lazy"}
 
 Figure 8: `c2_3`.
 
