@@ -5,7 +5,7 @@ permalink: /about/
 
 ## Background
 
-[BGM: 123 123-42 123-16]
+[BGM: 12-3 12-342 12-316]
 
 Hi, I'm Bozar. [Sirius to Dust](https://bozar.github.io/) is my personal blog where I share the things I learn and make. I'm interested in playing the chromatic harmonica, developing traditional Roguelike games, and reading and writing. You can also find me on:
 
@@ -31,6 +31,8 @@ Hi, I'm Bozar. [Sirius to Dust](https://bozar.github.io/) is my personal blog wh
 **[2026/12/18]** I launched this blog today, though my earliest posts on the web go back to 2008. Unfortunately I lost half the logs and nearly forgot my towel during a siege in 1453, so migrating and formatting the archive will take a bit. Check back soon as the old essays trickle in.
 
 **[2026/12/19]** Dev blogs moved from [itch.io](https://bozar.itch.io/) to this site. Release notes stayed behind, written by someone and read by no one.
+
+**[2026/12/22]** Migration done. Some articles were left out intentionally -- their topics are too shallow to be useful to anyone, and their content too mundane to be memorable to me. I'll follow old Julius's advice: *"History is created, not discovered."*
 
 ## Licensing
 
