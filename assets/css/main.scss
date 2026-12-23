@@ -28,6 +28,9 @@ figure.highlight {
   border-radius: 4px;
 }
 
+/* Widen the main content column and masthead at large screen sizes */
+$max-width: 1440px;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
@@ -104,4 +107,11 @@ i[class*=" fa-"],
 	margin: 0 0 1em;
 	font-size: $type-size-6;
 	line-height: 1.5;
+}
+
+/* Keep the footer aligned with the widened masthead and content */
+@include breakpoint($x-large) {
+	.page__footer footer {
+		max-width: $max-width;
+	}
 }
