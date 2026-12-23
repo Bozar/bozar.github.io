@@ -1,6 +1,6 @@
 # Sirius to Dust
 
-Source for [Sirius to Dust](https://bozar.github.io/), the personal blog of Bozar.  This repository is frequently rebased to maintain a clean commit history. The site is built with [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) and published with GitHub Pages.
+Source for [Sirius to Dust](https://bozar.github.io/), the personal blog of Bozar. The site is built with [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) and published with GitHub Pages.
 
 ## Licensing
 
