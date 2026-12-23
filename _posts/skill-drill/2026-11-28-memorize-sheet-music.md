@@ -6,7 +6,7 @@ tags: [tutorial]
 
 ## What is this file and what is RTTR
 
-This file comes from a conversation with DeepSeek Harness and acts as a skill-building guide for you, a real human reader. It explains how to memorize sheet music as a self-teaching chromatic harmonica player.
+This file comes from a conversation with DeepSeek Harness and acts as a skill-building guide for you, a real human reader. It explains how to memorize sheet music as a self-teaching chromatic harmonica player. Track [history versions](https://github.com/Bozar/bozar.github.io/blob/main/_posts/skill-drill/2026-11-28-memorize-sheet-music.md) on GitHub.
 
 RTTR refers to Rule, Tool, Task and Reason. Some of them can be omitted from a section.
 

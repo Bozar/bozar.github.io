@@ -6,7 +6,7 @@ tags: [tutorial]
 
 ## What is this file and what is RTTR
 
-This file comes from a conversation with DeepSeek Harness and acts as a skill-building guide for you, a real human reader. It explains how to make a customized table of contents for a novel.
+This file comes from a conversation with DeepSeek Harness and acts as a skill-building guide for you, a real human reader. It explains how to make a customized table of contents for a novel. Track [history versions](https://github.com/Bozar/bozar.github.io/blob/main/_posts/skill-drill/2026-12-05-read-novel.md) on GitHub.
 
 RTTR refers to Rule, Tool, Task and Reason. Some of them can be omitted from a section.
 
@@ -65,28 +65,58 @@ There are two types of "hidden desires": either the character doesn't say it alo
 
 - Record your own thinking products.
 	- Don't record things that are available from the book or Google.
+	- Don't record source text. Record prompts to them.
 - Each fold (column) corresponds to a function (i.e. it means something to you, not the book).
 - Sort notes by reading order, rather than chapter.
 - Patch notes. Don't change existing notes or IDs.
-	- Scene IDs on paper (`a01`) always increase.
+	- Scene IDs on paper (`A01`) always increase.
 	- Assign a new ID to a patch (fork, merge and amend).
 - CToC is the abbreviation of customized table of contents.
 - Tag: A universal ID that is used as a search key in CToC.
 
 **Subrule**: Sheet format
 
-- `A - SCENES`: `a01 ch01 {plot summary} {value change | TEXTURE}`
-	- If the value does not change, the scene could be a `TEXTURE`.
-- `B - PEOPLE`: `a01 ch01 {who}-{does what to}->{target}`
-- `C - LINES`: `a01 ch01 {quote source text}`
-- `D - QUESTIONS`: `a01 ch01 {question}->{answer or guess}`
-- Fork a note: Split a note.
-	- `a12 [FORK a01] ch01 {new note}`
-	- `a13 [FORK a01] ch01 {new note}`
-- Merge a note: Combine two or more notes into one.
-	- `a14 [MRGE a02 a03] ch02 ch03 {new note}`
-- Amend a note: Supersede an existing note.
-	- `a15 [AMND a04] ch04 {new note}`
+`````````
+Column A -- SCENES:
+
+- A01	[V01]	CH01
+	- {plot summary}
+	- {value change | TEXTURE}
+
+NOTE: If the value does not change, the scene could be a TEXTURE.
+
+Column B -- PEOPLE:
+
+- {who}
+	- A01	{does what to}	{target}
+
+Column C -- PROMPTS:
+
+- A01
+	- {prompt}
+
+Column D -- QUESTIONS:
+
+- A01
+	- {question}	{answer or guess}
+
+Fork a note -- Split a note:
+
+- A12	FORK A01
+	- {new note}
+- A13	FORK A01
+	- {new note}
+
+Merge a note -- Combine two or more notes into one:
+
+- A14	MRGE A02 A03
+	- {new note}
+
+Amend a note -- Supersede an existing note:
+
+- A15	AMND A04
+	- {new note}
+`````````
 
 > [QUOTE-FROM-LONGMAN-DICTIONARY]
 >
@@ -94,15 +124,15 @@ There are two types of "hidden desires": either the character doesn't say it alo
 
 ### 2.2 Task
 
-- Export your mind notes to a 4-fold A4 sheet in your free time.
+- Export your mind notes to a 4-fold sheet in your free time.
 
 ### 2.3 Reason
 
-Paper size or number of columns does not matter. What really matters: Write down 4 function-based notes on paper.
+Paper size or number of columns does not matter. You may even directly write into a text file to make step 3 easier. What really matters -- Write down 4 function-based notes.
 
 Keep every step (`1. Mental note`, `2. 4-fold sheet` and `3. Customized table of contents`) simple and stupid. Delay refactoring/improvement until you really have to, because "premature optimization is the root of all evil". That's why loading only 3 questions in brain RAM at every stage (`scene`, `chapter` and `book`), and patching notes, rather than modifying them.
 
-Use scene ID (`a01` on paper and `S01` in text file) as the UUID, because a scene in a novel, unlike its counterpart in a screenplay script or a stage play script, is designated by you. It means something to you. Chapter numbers, on the other hand, can be easily Googled. Besides, use `a01` instead of `a1` for ease of searching and replacing (e.g. `a1` also matches `a10`).
+Use scene ID (`A01` on paper and `S01` in text file) as the UUID, because a scene in a novel, unlike its counterpart in a screenplay script or a stage play script, is designated by you. It means something to you. Chapter numbers, on the other hand, can be easily Googled. Besides, use `A01` instead of `A1` for ease of searching and replacing (e.g. `A1` also matches `A10`).
 
 In `B - PEOPLE`, there must be at least one verb linking two people. A relation without a verb is just a family tree.
 
@@ -123,13 +153,13 @@ In `B - PEOPLE`, there must be at least one verb linking two people. A relation 
 	- `## USES`: a `situation-scene_id` dictionary
 	- `WEB`: character relation, with verbs on edges
 	- `CONTROLLING IDEA:`, `TEXTURE`, `INTERIOR`, `ADDRESS`, `USE:`
-	- `S01`, `CH01`, `S02 IN S01`
+	- `A01` (column A), `S01` (scene), `V01` (volume), `CH01` (chapter), `S02 IN S01`
 	- `FORK`, `MRGE`, `AMND`
 - Don't merge `## MOTIFS` into `## USES`.
 - Don't freeze a scene ID until it's referenced outside this CToC.
 	- `## POST-EDITS` begins with the first edit made after a scene ID is frozen.
 	- Before that, silently renumber scene IDs after an insertion.
-- If a scene has two value changes (dignity--, friendship--), it is probably two scenes.
+- If a scene has two value changes (dignity-, friendship-), it is probably two scenes.
 - A scene is defined by a value change, not by length.
 	- A forty-page monologue that has no value change but has a `USE:` is a `TEXTURE` in `## SCENES` or a line in `## VOICES`.
 	- A three-sentence monologue which leads to a point of no return, on the other hand, could be a nested scene (`S02 IN S01`).
@@ -158,22 +188,34 @@ CONTROLLING IDEA: {description}
 
 ## MAP
 
-- {who}'s {desire or value}	S01 {change 1}	S02 {change 2}
+- {who}'s {desire or value}
+	- S01 {change 1}
+	- S02 {change 2}
 
 WEB:
 
-- {who}	{verb 1}	S01 {target 1}	{verb 2}	S02 {target 2}
+- {who}
+	- S01	{verb 1}	{target 1}
+	- S02	{verb 2}	{target 2}
 
 ## SCENES
 
-- S01	CH01	{scene label}	{optional: summary}	{value change | TEXTURE}	{optional: quote}	USE: {usage}
+- S01	[V01]	CH01
+	- {scene label}	[summary]
+	- {value change | TEXTURE}
+	- [prompt]
+	- USE: {usage}
 
 ## POST-EDITS
 
-- S12	[FORK S01]	CH01	...
-- S13	[FORK S01]	CH01	...
-- S14	[MRGE S02 S03]	CH02 CH03	...
-- S15	[AMND S04]	CH04	...
+- S12	FORK S01
+	- ...
+- S13	FORK S01
+	- ...
+- S14	MRGE S02 S03
+	- ...
+- S15	AMND S04
+	- ...
 
 ## VOICES
 
@@ -185,13 +227,13 @@ WEB:
 
 ## MOTIFS
 
-- {motif 1}	S01, S02
-- {motif 2}	S03, S04
+- {motif 1}	S01 S02
+- {motif 2}	S03 S04
 
 ## USES
 
-- {use 1}	S01, S02
-- {use 2}	S03, S04
+- {use 1}	S01 S02
+- {use 2}	S03 S04
 `````````
 
 ### 3.2 Task
