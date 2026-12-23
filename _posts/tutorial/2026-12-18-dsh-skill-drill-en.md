@@ -4,6 +4,11 @@ date: 2026-12-18
 tags: [tutorial]
 ---
 
+- 2026-12-23 Update:
+	- I use B5-sized paper actually, not A4.
+	- The stack of paper is fastend by a music book clip now, instead of a clipper.
+	- The latest version of *Appendix B: An RTTR File for Novel Reading* is available on [my blog](https://bozar.github.io/2026/12/05/read-novel.html).
+
 ## What Do I Use an AI Agent for
 
 > Wake me when you need me.
