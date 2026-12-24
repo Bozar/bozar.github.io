@@ -6,7 +6,7 @@ tags: [ttrpg-规则, 翻译]
 
 ## 简介
 
-- [原文链接](https://www.nullsheen.com/posts/what-shadowrun-edition-should-i-choose/)
+- 作者：Dean，[原文链接](https://www.nullsheen.com/posts/what-shadowrun-edition-should-i-choose/)
 - 部分译名参考了 [[SR/5E] 序章：未来敌托邦, 序章及俚语表](https://trow.cc/board/showtopic=25355) 和 [【翻译WIP】Shadowrun 5e 核心规则 - Life in the Sixth World](https://trow.cc/board/showtopic=25305)
 
 在《暗影潜袭》的各个 Reddit 分区里，有一个问题十分常见：我和我的玩家们适合哪一版规则？很可惜，答案永远都是“要看情况”。我将尽力呈现所有信息，让你和玩家们做出选择。每个版本都大有可玩之处，为你的游戏带来截然不同的体验。下面来看看你们团队会选中哪一版。这将是一份持续更新的文档，我会寻找更贴切的例子，根据读者反馈更好地解释版本差异。
