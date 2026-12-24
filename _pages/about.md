@@ -28,18 +28,18 @@ Hi, I'm Bozar. [Sirius to Dust](https://bozar.github.io/) is my personal blog wh
 
 ## Migrating old articles
 
-**[2026/12/18]** I launched this blog today, though my earliest posts on the web go back to 2008. Unfortunately I lost half the logs and nearly forgot my towel during a siege in 1453, so migrating and formatting the archive will take a bit. Check back soon as the old essays trickle in.
+**[2026-12-18]** I launched this blog today, though my earliest posts on the web go back to 2008. Unfortunately I lost half the logs and nearly forgot my towel during a siege in 1453, so migrating and formatting the archive will take a bit. Check back soon as the old essays trickle in.
 
-**[2026/12/19]** Dev blogs moved from [itch.io](https://bozar.itch.io/) to this site. Release notes stayed behind, written by someone and read by no one.
+**[2026-12-19]** Dev blogs moved from [itch.io](https://bozar.itch.io/) to this site. Release notes stayed behind, written by someone and read by no one.
 
-**[2026/12/22]** Migration done. Some articles were left out intentionally -- their topics are too shallow to be useful to anyone, and their content too mundane to be memorable to me. I'll follow old Julius's advice: *"History is created, not discovered."*
+**[2026-12-22]** Migration done. Some articles were left out intentionally -- their topics are too shallow to be useful to anyone, and their content too mundane to be memorable to me. I'll follow old Julius's advice: *"History is created, not discovered."*
 
 ## Licensing
 
 Unless otherwise noted:
 
-- Original content by Bozar — posts, pages, and original images — is licensed under [CC BY-NC 4.0]({{ '/LICENSE' | relative_url }}). You may share and adapt it for noncommercial purposes with attribution.
-- Original code — site configuration, Liquid, SCSS, and code snippets — is licensed under the [MIT License]({{ '/LICENSE-CODE' | relative_url }}).
+- Original content by Bozar -- posts, pages, and original images -- is licensed under [CC BY-NC 4.0]({{ '/LICENSE' | relative_url }}). You may share and adapt it for noncommercial purposes with attribution.
+- Original code -- site configuration, Liquid, SCSS, and code snippets -- is licensed under the [MIT License]({{ '/LICENSE-CODE' | relative_url }}).
 - Third-party material, such as quotations, third-party images, and trademarks, remains under its own terms and is not relicensed here. The site uses the [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) theme, which is also under its own license.
 
 ### Reusing original content
