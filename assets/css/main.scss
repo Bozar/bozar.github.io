@@ -1,0 +1,127 @@
+---
+# Only the main Sass file needs front matter
+---
+
+@charset "utf-8";
+
+/* Light syntax highlighting (Solarized Light Base16) */
+$base00: #fafafa; // Code block background
+$base01: #073642;
+$base02: #586e75;
+$base03: #657b83; // Comments
+$base04: #839496;
+$base05: #586e75; // Default code text
+$base06: #eee8d5;
+$base07: #fdf6e3;
+$base08: #dc322f; // Variables, tags
+$base09: #cb4b16; // Integers, constants
+$base0a: #b58900; // Classes, types
+$base0b: #859900; // Strings
+$base0c: #2aa198; // Support, regex
+$base0d: #268bd2; // Functions, methods
+$base0e: #6c71c4; // Keywords
+$base0f: #d33682;
+
+div.highlighter-rouge,
+figure.highlight {
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+}
+
+/* Widen the main content column and masthead at large screen sizes */
+$max-width: 1440px;
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials
+
+/* Limit archive title links to the title text */
+.archive__item-title a[rel="permalink"]::before {
+	content: none;
+}
+
+/* Hide post excerpts in listings, but keep them in search results */
+.initial-content .archive__item-excerpt {
+	display: none;
+}
+
+/* Show post tags under titles in archive listings */
+.archive__item-tags {
+	margin: 0 0 0.25em;
+	font-size: $type-size-7;
+
+	.page__taxonomy-item {
+		margin-bottom: 4px;
+	}
+}
+
+/* Show a text label for the masthead search toggle */
+.search__toggle {
+	padding-inline: 0.25rem;
+	font-family: $sans-serif;
+	font-size: $type-size-6;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	white-space: nowrap;
+
+	&::after {
+		content: "Search";
+	}
+}
+
+/* Shrink Previous / Next post pagination buttons */
+.pagination--pager {
+  width: auto;             /* Stops buttons from stretching to 50% width each */
+  padding: 0.5em 1em;      /* Reduces internal button height and width (default is 1em 2em) */
+  font-size: 0.75em;       /* Shrinks the button text (default is $type-size-5 / 1em) */
+}
+
+/* Hide all Font Awesome icons */
+i[class^="fa-"],
+i[class*=" fa-"],
+.fas,
+.far,
+.fab,
+.fa {
+  display: none !important;
+}
+
+/* Text-only label for the code copy button */
+.page__content pre.highlight .clipboard-copy-button {
+	top: -0.1em;
+	width: auto;
+	height: auto;
+	color: $base03;
+	opacity: 0.7;
+	font-family: $sans-serif;
+	font-size: 0.75rem;
+	font-weight: 700;
+	line-height: 1.5;
+
+	&:hover {
+		opacity: 1;
+		color: $base01;
+	}
+}
+
+.page__content pre.highlight .clipboard-copy-button::after {
+	content: "COPY";
+}
+
+.page__content pre.highlight .clipboard-copy-button.copied::after {
+	content: "COPIED";
+}
+
+/* Footer license notice */
+.page__footer-license {
+	margin: 0 0 1em;
+	font-size: $type-size-6;
+	line-height: 1.5;
+}
+
+/* Keep the footer aligned with the widened masthead and content */
+@include breakpoint($x-large) {
+	.page__footer footer {
+		max-width: $max-width;
+	}
+}
