@@ -22,7 +22,7 @@ Hi, I'm Bozar. [Sirius to Dust](https://bozar.github.io/) is my personal blog wh
 	- The only thing a Vim ninja cannot do is brew a cup of coffee with three modifier keys.
 	- The only thing a Neovim user does well is write Lua scripts.
 - Programming languages: Bash and Go
-	- How to solve it in a not-so-Polya way? Bash it if it works. Otherwise, Go for it.
+	- How to solve a problem in a not-so-Polya way? Bash it if it works. Go for it if it doesn't.
 - AI agent: DeepSeek Harness
 	- We are too late. [STATIC] has annihilated [STATIC]. Be glad you're not here, [STATIC]. [STATIC] into the unknown. Find Doctor [STATIC], [STATIC] Lord. [STATIC]. [STATIC] counting on you. I AM COUNTING ON YOU.
 
@@ -32,7 +32,7 @@ Hi, I'm Bozar. [Sirius to Dust](https://bozar.github.io/) is my personal blog wh
 
 **[2026-12-19]** Dev blogs moved from [itch.io](https://bozar.itch.io/) to this site. Release notes stayed behind, written by someone and read by no one.
 
-**[2026-12-22]** Migration done. Some articles were left out intentionally -- their topics are too shallow to be useful to anyone, and their content too mundane to be memorable to me. I'll follow old Julius's advice: *"History is created, not discovered."*
+**[2026-12-22]** Migration done. Some articles were left out intentionally -- their topics are too shallow to be useful to anyone, and their content too mundane to be memorable to me. I followed old Julius's advice: *"History is created, not discovered."*
 
 ## Licensing
 
