@@ -1,5 +1,6 @@
 remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 minimal_mistakes_skin: "dirt"
+date_format: "%Y-%m-%d"
 
 plugins:
   - jekyll-include-cache
